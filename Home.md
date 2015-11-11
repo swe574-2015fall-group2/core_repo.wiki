@@ -1,23 +1,70 @@
 ### Class Notes
-[Pink Elephant Project Plan](https://docs.google.com/spreadsheets/d/1M2OhdnDqinZlP8-eR3fqGSfHMx8ptkWrLDyxLBIRGm8/edit#gid=1495075393)
+[Week 7](https://onedrive.live.com/redir?resid=1571C717A54B2868!5483&authkey=!AIozgdsqeJ3dOG8&ithint=file%2cdocx)
+
+[Week 6](https://onedrive.live.com/redir?resid=1571C717A54B2868!5482&authkey=!APFy5g35ED_k-2M&ithint=file%2cdocx)
+
+[Week 5](https://onedrive.live.com/redir?resid=1571C717A54B2868!5481&authkey=!AHJj4BMD854nUHs&ithint=file%2cdocx)
+
+[Week 4](https://onedrive.live.com/redir?resid=1571C717A54B2868!5480&authkey=!AKfOjV--CX-qS8k&ithint=file%2cdocx)
+
+[Week 3](https://onedrive.live.com/redir?resid=1571C717A54B2868!5479&authkey=!AA_TQN4w14Fsob0&ithint=file%2cdocx)
+
+[Week 2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5478&authkey=!AKEzGH2c9zF5OfE&ithint=file%2cdocx)
 
 ### Project Plan
-[Mobile Mockups](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+[Revision 1.1](https://onedrive.live.com/redir?resid=1571C717A54B2868!5485&authkey=!AISxyfybnxAXSzA&ithint=file%2cxlsx)
+
+[Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5486&authkey=!AL_l2amrrKnwWLE&ithint=file%2cxlsx)
 
 ### Showcase Presentation
-[Mobile Mockups](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+[Week 7](https://onedrive.live.com/redir?resid=1571C717A54B2868!5489&authkey=!ADYL5EQDwCev0dU&ithint=file%2cpptx)
+
+[Week 6](https://onedrive.live.com/redir?resid=1571C717A54B2868!5490&authkey=!AI_j4NhBTspeA3I&ithint=file%2cpptx)
 
 ### Requirements Specifications Document
-[Mobile Mockups](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+[Revision 1.3](https://onedrive.live.com/redir?resid=1571C717A54B2868!5494&authkey=!ACc5cwceuGjEWWg&ithint=file%2cdocx)
+
+[Revision 1.2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5495&authkey=!APEQY1qvb-_RXRw&ithint=file%2cdocx)
+
+[Revision 1.1](https://onedrive.live.com/redir?resid=1571C717A54B2868!5491&authkey=!AFBQ51zNXUTlxv0&ithint=file%2cdocx)
+
+[Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5492&authkey=!AKte41y4zxDZMmI&ithint=file%2cdocx)
+
+[Draft](https://onedrive.live.com/redir?resid=1571C717A54B2868!5493&authkey=!ACI6YqaPNEG7PeM&ithint=file%2cdocx)
 
 ### Design Specifications Document
-[Mobile Mockups](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+[Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5499&authkey=!AHzTjUZVtyXCsqs&ithint=file%2cdocx)
+
+[Draft 2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5498&authkey=!AFB1F08dJGom2HI&ithint=file%2cdocx)
 
 ### Web Mockups
-[Mobile Mockups](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+[Revision 1.3](https://onedrive.live.com/redir?resid=1571C717A54B2868!5501&authkey=!AGqSgeCv3G79jiE&ithint=file%2cpdf)
+
+[Revision 1.2](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+
+[Revision 1.1](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+
+[Revision 1.0](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+
+[Draft](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
 
 ### Mobile Mockups
-[Mobile Mockups](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+
+[Revision 1.3](https://onedrive.live.com/redir?resid=1571C717A54B2868!5501&authkey=!AGqSgeCv3G79jiE&ithint=file%2cpdf
+)
+[Revision 1.2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5502&authkey=!AKN_HvLU9jGSsss&ithint=file%2cpdf)
+
+[Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5500&authkey=!ALluFWhCQzvKsZo&ithint=file%2cpdf)
+
+### Web Mockups
+[Revision 1.3](https://onedrive.live.com/redir?resid=1571C717A54B2868!5506&authkey=!ALPi6F-2A6sQv0s&ithint=file%2cpdf)
+
+[Revision 1.2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5504&authkey=!AEXc5uy2QpjIKpM&ithint=file%2cpdf)
+
+[Revision 1.1](https://onedrive.live.com/redir?resid=1571C717A54B2868!5505&authkey=!AE7VHU6vJis_H3I&ithint=file%2cpdf)
+
+[Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5503&authkey=!AHnJqKXp2ZGxWPE&ithint=file%2cpdf)
+
 
 ### Production Links
 [Pink Elephant WEB](http://46.101.225.73/)
