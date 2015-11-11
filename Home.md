@@ -1,14 +1,25 @@
-# Sweet Documents!!!
+### Class Notes
 [Pink Elephant Project Plan](https://docs.google.com/spreadsheets/d/1M2OhdnDqinZlP8-eR3fqGSfHMx8ptkWrLDyxLBIRGm8/edit#gid=1495075393)
 
-[Pink Elephant Requirements Specification Document](https://docs.google.com/document/d/1hdrOakS0A4WMDnUS-rOQV2eCkxn30M0Tx4zrhrUHrpA/edit#)
-
-[Pink Elephant Design Specification Document](https://docs.google.com/document/d/1cHbNlMLbDR2RUNoYLAoCrrYQz5ZcYvNoSXoUm_YJrgM/edit#)
-
-# Delicious Mockups!!!
+### Project Plan
 [Mobile Mockups](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
 
-# Hot Production Links!!!
+### Showcase Presentation
+[Mobile Mockups](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+
+### Requirements Specifications Document
+[Mobile Mockups](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+
+### Design Specifications Document
+[Mobile Mockups](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+
+### Web Mockups
+[Mobile Mockups](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+
+### Mobile Mockups
+[Mobile Mockups](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+
+### Production Links
 [Pink Elephant WEB](http://46.101.225.73/)
 
 [http://46.101.225.73:9000/api-docs](http://46.101.225.73:9000/api-docs) can be used with [Swagger](http://petstore.swagger.io/#/)
