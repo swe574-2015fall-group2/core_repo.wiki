@@ -22,6 +22,8 @@
 [Week 6](https://onedrive.live.com/redir?resid=1571C717A54B2868!5490&authkey=!AI_j4NhBTspeA3I&ithint=file%2cpptx)
 
 ### Requirements Specifications Document
+[Revision 1.4](https://onedrive.live.com/redir?resid=1571C717A54B2868!5655&authkey=!APloSi38Hnt8EF4&ithint=file%2cdocx)
+
 [Revision 1.3](https://onedrive.live.com/redir?resid=1571C717A54B2868!5494&authkey=!ACc5cwceuGjEWWg&ithint=file%2cdocx)
 
 [Revision 1.2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5495&authkey=!APEQY1qvb-_RXRw&ithint=file%2cdocx)
@@ -70,4 +72,3 @@
 [Pink Elephant WEB](http://46.101.225.73/)
 
 [http://46.101.225.73:9000/api-docs](http://46.101.225.73:9000/api-docs) can be used with [Swagger](http://petstore.swagger.io/#/)
-
