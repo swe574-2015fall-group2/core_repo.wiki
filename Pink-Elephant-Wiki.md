@@ -69,6 +69,6 @@
 
 
 ### Production Links
-[Pink Elephant WEB](http://46.101.225.73/)
+[Pink Elephant WEB](http://http://162.243.215.160//)
 
-[http://46.101.225.73:9000/api-docs](http://46.101.225.73:9000/api-docs) can be used with [Swagger](http://petstore.swagger.io/#/)
+[http://46.101.225.73:9000/api-docs](http://http://162.243.215.160/:9000/api-docs) can be used with [Swagger](http://petstore.swagger.io/#/)
