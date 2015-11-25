@@ -58,8 +58,8 @@
 
 ### Mobile Mockups
 
-[Revision 1.3](https://onedrive.live.com/redir?resid=1571C717A54B2868!5501&authkey=!AGqSgeCv3G79jiE&ithint=file%2cpdf
-)
+[Revision 1.3](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/igh3kvshpf6m/Pink_Elephant_Rev_1.3.bmpr)
+
 [Revision 1.2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5502&authkey=!AKN_HvLU9jGSsss&ithint=file%2cpdf)
 
 [Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5500&authkey=!ALluFWhCQzvKsZo&ithint=file%2cpdf)
