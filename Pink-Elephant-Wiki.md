@@ -48,7 +48,7 @@
 ### Web Mockups
 [Revision 1.3](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/igh3kvshpf6m/Pink_Elephant_Rev_1.3.bmpr)
 
-[Revision 1.2](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+[Revision 1.2](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ig7b5z46w91z/Pink_Elephant_Rev_1.2.bmpr)
 
 [Revision 1.1](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
 
