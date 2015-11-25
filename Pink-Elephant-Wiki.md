@@ -13,6 +13,8 @@
 
 ### Project Plan
 
+[Revision 1.3](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihfcj50534a0/SWE574Group2Project_PlanRev13.xlsx)
+
 [Revision 1.2](https://onedrive.live.com/redir?resid=1571C717A54B2868!6359&authkey=!AGm0MU8mpUn-qVY&ithint=file%2cxlsx)
 
 [Revision 1.1](https://onedrive.live.com/redir?resid=1571C717A54B2868!5485&authkey=!AISxyfybnxAXSzA&ithint=file%2cxlsx)
