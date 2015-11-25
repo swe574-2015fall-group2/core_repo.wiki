@@ -46,7 +46,7 @@
 [Draft 2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5498&authkey=!AFB1F08dJGom2HI&ithint=file%2cdocx)
 
 ### Web Mockups
-[Revision 1.3](https://onedrive.live.com/redir?resid=1571C717A54B2868!5501&authkey=!AGqSgeCv3G79jiE&ithint=file%2cpdf)
+[Revision 1.3](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/igh3kvshpf6m/Pink_Elephant_Rev_1.3.bmpr)
 
 [Revision 1.2](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
 
