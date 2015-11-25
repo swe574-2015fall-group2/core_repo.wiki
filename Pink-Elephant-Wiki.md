@@ -50,9 +50,9 @@
 
 [Revision 1.2](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ig7b5z46w91z/Pink_Elephant_Rev_1.2.bmpr)
 
-[Revision 1.1](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+[Revision 1.1](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ig1j1gmqwem0/Pink_Elephant_Rev_1.1.bmpr)
 
-[Revision 1.0](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
+[Revision 1.0](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ify0usm81o5i/Pink_Elephant__Rev_1.0__Presentation.pdf)
 
 [Draft](https://drive.google.com/file/d/0BxserXWRSK5nYzVYOWZaV1dVTnM/view?usp=sharing)
 
@@ -63,15 +63,6 @@
 [Revision 1.2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5502&authkey=!AKN_HvLU9jGSsss&ithint=file%2cpdf)
 
 [Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5500&authkey=!ALluFWhCQzvKsZo&ithint=file%2cpdf)
-
-### Web Mockups
-[Revision 1.3](https://onedrive.live.com/redir?resid=1571C717A54B2868!5506&authkey=!ALPi6F-2A6sQv0s&ithint=file%2cpdf)
-
-[Revision 1.2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5504&authkey=!AEXc5uy2QpjIKpM&ithint=file%2cpdf)
-
-[Revision 1.1](https://onedrive.live.com/redir?resid=1571C717A54B2868!5505&authkey=!AE7VHU6vJis_H3I&ithint=file%2cpdf)
-
-[Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5503&authkey=!AHnJqKXp2ZGxWPE&ithint=file%2cpdf)
 
 
 ### Production Links
