@@ -1,6 +1,6 @@
 SPM
 
-https://docs.google.com/document/d/1R4wp-3Bxks84AyPFHDlrBPTbM-eOLxQ8QqMnagd0q5Q/edit#
+https://docs.google.com/document/d/1R4wp-3Bxks84AyPFHDlrBPTbM-eOLxQ8QqMnagd0q5Q/edit?usp=sharing
 
 RSD
 
