@@ -3,6 +3,9 @@
 
 [http://162.243.215.160:9000/api-docs](http://162.243.215.160:9000/api-docs) can be used with [Swagger](http://petstore.swagger.io/#/)
 
+### Software Product Manual
+[Draft](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihl9dsqup3k5/SWE574Group2SPMDraft.docx)
+
 
 ### Showcase Presentation
 
@@ -65,8 +68,6 @@
 
 [Draft 2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5498&authkey=!AFB1F08dJGom2HI&ithint=file%2cdocx)
 
-### Software Product Manual
-[Draft](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihl9dsqup3k5/SWE574Group2SPMDraft.docx)
 
 ### Web Mockups
 [Revision 1.3](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/igh3kvshpf6m/Pink_Elephant_Rev_1.3.bmpr)
