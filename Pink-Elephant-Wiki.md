@@ -16,6 +16,8 @@
 
 ### Project Plan
 
+[Revision 1.4](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihm663kkc1od/SWE574Group2ProjectPlanRev1.4.xlsx)
+
 [Revision 1.3](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihfcj50534a0/SWE574Group2Project_PlanRev13.xlsx)
 
 [Revision 1.2](https://onedrive.live.com/redir?resid=1571C717A54B2868!6359&authkey=!AGm0MU8mpUn-qVY&ithint=file%2cxlsx)
@@ -26,6 +28,8 @@
 
 ### Showcase Presentation
 
+[Week 10](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihm66ec5sf3c/Pink_Elephant_Showcase_Week10.pptx)
+
 [Week 9](https://onedrive.live.com/redir?resid=1571C717A54B2868!6361&authkey=!AFzFP5ebIL_dhTc&ithint=file%2cpptx)
 
 [Week 7](https://onedrive.live.com/redir?resid=1571C717A54B2868!5489&authkey=!ADYL5EQDwCev0dU&ithint=file%2cpptx)
@@ -33,6 +37,7 @@
 [Week 6](https://onedrive.live.com/redir?resid=1571C717A54B2868!5490&authkey=!AI_j4NhBTspeA3I&ithint=file%2cpptx)
 
 ### Requirements Specifications Document
+
 [Revision 1.4](https://onedrive.live.com/redir?resid=1571C717A54B2868!5655&authkey=!APloSi38Hnt8EF4&ithint=file%2cdocx)
 
 [Revision 1.3](https://onedrive.live.com/redir?resid=1571C717A54B2868!5494&authkey=!ACc5cwceuGjEWWg&ithint=file%2cdocx)
