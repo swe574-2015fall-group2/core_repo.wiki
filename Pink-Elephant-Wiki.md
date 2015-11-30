@@ -1,3 +1,34 @@
+### Production Links
+[Pink Elephant WEB](http://162.243.215.160/#/)
+
+[http://162.243.215.160:9000/api-docs](http://162.243.215.160:9000/api-docs) can be used with [Swagger](http://petstore.swagger.io/#/)
+
+
+### Showcase Presentation
+
+[Week 10](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihm66ec5sf3c/Pink_Elephant_Showcase_Week10.pptx)
+
+[Week 9](https://onedrive.live.com/redir?resid=1571C717A54B2868!6361&authkey=!AFzFP5ebIL_dhTc&ithint=file%2cpptx)
+
+[Week 7](https://onedrive.live.com/redir?resid=1571C717A54B2868!5489&authkey=!ADYL5EQDwCev0dU&ithint=file%2cpptx)
+
+[Week 6](https://onedrive.live.com/redir?resid=1571C717A54B2868!5490&authkey=!AI_j4NhBTspeA3I&ithint=file%2cpptx)
+
+
+### Project Plan
+
+[Revision 1.4](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihm663kkc1od/SWE574Group2ProjectPlanRev1.4.xlsx)
+
+[Revision 1.3](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihfcj50534a0/SWE574Group2Project_PlanRev13.xlsx)
+
+[Revision 1.2](https://onedrive.live.com/redir?resid=1571C717A54B2868!6359&authkey=!AGm0MU8mpUn-qVY&ithint=file%2cxlsx)
+
+[Revision 1.1](https://onedrive.live.com/redir?resid=1571C717A54B2868!5485&authkey=!AISxyfybnxAXSzA&ithint=file%2cxlsx)
+
+[Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5486&authkey=!AL_l2amrrKnwWLE&ithint=file%2cxlsx)
+
+
+
 ### Class Notes
 
 [Week 9](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihl9av2fbena/Week9ClassNotes.docx)
@@ -14,27 +45,6 @@
 
 [Week 2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5478&authkey=!AKEzGH2c9zF5OfE&ithint=file%2cdocx)
 
-### Project Plan
-
-[Revision 1.4](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihm663kkc1od/SWE574Group2ProjectPlanRev1.4.xlsx)
-
-[Revision 1.3](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihfcj50534a0/SWE574Group2Project_PlanRev13.xlsx)
-
-[Revision 1.2](https://onedrive.live.com/redir?resid=1571C717A54B2868!6359&authkey=!AGm0MU8mpUn-qVY&ithint=file%2cxlsx)
-
-[Revision 1.1](https://onedrive.live.com/redir?resid=1571C717A54B2868!5485&authkey=!AISxyfybnxAXSzA&ithint=file%2cxlsx)
-
-[Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5486&authkey=!AL_l2amrrKnwWLE&ithint=file%2cxlsx)
-
-### Showcase Presentation
-
-[Week 10](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihm66ec5sf3c/Pink_Elephant_Showcase_Week10.pptx)
-
-[Week 9](https://onedrive.live.com/redir?resid=1571C717A54B2868!6361&authkey=!AFzFP5ebIL_dhTc&ithint=file%2cpptx)
-
-[Week 7](https://onedrive.live.com/redir?resid=1571C717A54B2868!5489&authkey=!ADYL5EQDwCev0dU&ithint=file%2cpptx)
-
-[Week 6](https://onedrive.live.com/redir?resid=1571C717A54B2868!5490&authkey=!AI_j4NhBTspeA3I&ithint=file%2cpptx)
 
 ### Requirements Specifications Document
 
@@ -77,8 +87,3 @@
 
 [Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5500&authkey=!ALluFWhCQzvKsZo&ithint=file%2cpdf)
 
-
-### Production Links
-[Pink Elephant WEB](http://162.243.215.160/#/)
-
-[http://162.243.215.160:9000/api-docs](http://162.243.215.160:9000/api-docs) can be used with [Swagger](http://petstore.swagger.io/#/)
