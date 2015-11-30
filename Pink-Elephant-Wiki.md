@@ -1,4 +1,7 @@
 ### Class Notes
+
+[Week 9](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihl9av2fbena/Week9ClassNotes.docx)
+
 [Week 7](https://onedrive.live.com/redir?resid=1571C717A54B2868!5483&authkey=!AIozgdsqeJ3dOG8&ithint=file%2cdocx)
 
 [Week 6](https://onedrive.live.com/redir?resid=1571C717A54B2868!5482&authkey=!APFy5g35ED_k-2M&ithint=file%2cdocx)
@@ -46,6 +49,9 @@
 [Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5499&authkey=!AHzTjUZVtyXCsqs&ithint=file%2cdocx)
 
 [Draft 2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5498&authkey=!AFB1F08dJGom2HI&ithint=file%2cdocx)
+
+### Software Product Manual
+[Draft](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihl9dsqup3k5/SWE574Group2SPMDraft.docx)
 
 ### Web Mockups
 [Revision 1.3](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/igh3kvshpf6m/Pink_Elephant_Rev_1.3.bmpr)
