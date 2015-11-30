@@ -34,6 +34,8 @@
 
 ### Class Notes
 
+[Week 10](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihmjff2vxjtb/Class_Notes__Week_10.docx)
+
 [Week 9](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihl9av2fbena/Week9ClassNotes.docx)
 
 [Week 7](https://onedrive.live.com/redir?resid=1571C717A54B2868!5483&authkey=!AIozgdsqeJ3dOG8&ithint=file%2cdocx)
