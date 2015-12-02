@@ -20,6 +20,8 @@
 
 ### Project Plan
 
+[Revision 1.5](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihph1vavxcd9/SWE574Group2Project_PlanRev1.5.xlsx)
+
 [Revision 1.4](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihm663kkc1od/SWE574Group2ProjectPlanRev1.4.xlsx)
 
 [Revision 1.3](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihfcj50534a0/SWE574Group2Project_PlanRev13.xlsx)
