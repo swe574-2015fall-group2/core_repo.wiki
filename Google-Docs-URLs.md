@@ -12,7 +12,10 @@ https://docs.google.com/document/d/1cHbNlMLbDR2RUNoYLAoCrrYQz5ZcYvNoSXoUm_YJrgM/
 
 Project Plan
 
-https://docs.google.com/spreadsheets/d/1M2OhdnDqinZlP8-eR3fqGSfHMx8ptkWrLDyxLBIRGm8/edit#gid=1495075393
+https://trello.com/b/IgUyJfgI/pink-elephant-project-plan
+
+*To create Gantt Chart of the Project Plan, add Ganttify to your Trello account:
+https://www.gantt-chart.com/
 
 Showcase Presentation
 
