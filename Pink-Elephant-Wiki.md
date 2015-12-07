@@ -13,6 +13,8 @@
 
 ### Showcase Presentation
 
+[Week 11](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihw63g4tmuqu/Pink_Elephant_Showcase_Week11.pptx)
+
 [Week 10](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihm66ec5sf3c/Pink_Elephant_Showcase_Week10.pptx)
 
 [Week 9](https://onedrive.live.com/redir?resid=1571C717A54B2868!6361&authkey=!AFzFP5ebIL_dhTc&ithint=file%2cpptx)
@@ -23,6 +25,8 @@
 
 
 ### Project Plan
+
+[Revision 1.6](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihw6418j9odx/Project_Plan_Rev__1.6.png)
 
 [Revision 1.5](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihph1vavxcd9/SWE574Group2Project_PlanRev1.5.xlsx)
 
