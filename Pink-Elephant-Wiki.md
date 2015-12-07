@@ -4,7 +4,11 @@
 [http://162.243.215.160:9000/api-docs](http://162.243.215.160:9000/api-docs) can be used with [Swagger](http://petstore.swagger.io/#/)
 
 ### Software Product Manual
+
+[Revision 1.0](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihvv0jxg7kyy/SWE574Group2SPMRev1.0.docx)
+
 [Draft](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihl9dsqup3k5/SWE574Group2SPMDraft.docx)
+
 
 
 ### Showcase Presentation
