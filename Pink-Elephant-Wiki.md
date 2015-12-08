@@ -63,6 +63,8 @@
 
 ### Requirements Specifications Document
 
+[Revision 1.5](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihy0yvvaypc/SWE574Group2RSDRev1.5.docx)
+
 [Revision 1.4](https://onedrive.live.com/redir?resid=1571C717A54B2868!5655&authkey=!APloSi38Hnt8EF4&ithint=file%2cdocx)
 
 [Revision 1.3](https://onedrive.live.com/redir?resid=1571C717A54B2868!5494&authkey=!ACc5cwceuGjEWWg&ithint=file%2cdocx)
