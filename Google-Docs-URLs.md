@@ -17,6 +17,9 @@ https://trello.com/b/IgUyJfgI/pink-elephant-project-plan
 *To create Gantt Chart of the Project Plan, add Ganttify to your Trello account:
 https://www.gantt-chart.com/
 
+*To make Trello issues dependent to each other, just add the following extention to your Chrome browser:
+https://chrome.google.com/webstore/detail/trello-card-dependencies/ddhnhdoghhfoeceiohphmjkcemlkkock
+
 Showcase Presentation
 
 https://docs.google.com/presentation/d/122HW1dNvBJIYFyGRiz8hLj4KUMSpmZ-SHJThad2VrqE/edit?usp=sharing
