@@ -50,6 +50,10 @@
 
 ### Class Notes
 
+[Week 12](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ii6lig1gkho2/Class_Notes_Week_12.docx)
+
+[Week 11](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ii6kp2l6dne8/Class_Notes_Week_11.docx)
+
 [Week 10](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihmjff2vxjtb/Class_Notes__Week_10.docx)
 
 [Week 9](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihl9av2fbena/Week9ClassNotes.docx)
