@@ -56,6 +56,8 @@
 
 ### Class Notes
 
+[Week 13](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iigf9s6iyln6/Class_Meeting__Week_13.docx)
+
 [Week 12](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ii6lig1gkho2/Class_Notes_Week_12.docx)
 
 [Week 11](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ii6kp2l6dne8/Class_Notes_Week_11.docx)
