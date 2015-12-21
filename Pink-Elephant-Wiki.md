@@ -17,6 +17,8 @@
 
 ### Showcase Presentation
 
+[Week 13](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iig5mtij532o/Pink_Elephant_Showcase_Week13.pptx)
+
 [Week 12](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ii67ui0f1dpk/Pink_Elephant_Showcase_Week_12.pptx)
 
 [Week 11](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihw63g4tmuqu/Pink_Elephant_Showcase_Week11.pptx)
@@ -31,6 +33,8 @@
 
 
 ### Project Plan
+
+[Revision 1.8](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iig5mbwvzzma/SWE574ProjectPlanRev1.8.pdf)
 
 [Revision 1.7](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ii67uznrg551/SWE574Group2ProjectPlanRev1.7.pdf)
 
@@ -92,6 +96,9 @@
 [Draft](https://onedrive.live.com/redir?resid=1571C717A54B2868!5493&authkey=!ACI6YqaPNEG7PeM&ithint=file%2cdocx)
 
 ### Design Specifications Document
+
+[Revision 1.1](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iig5lubbynq3/SWE574DSDRev1.1.docx)
+
 [Revision 1.0](https://onedrive.live.com/redir?resid=1571C717A54B2868!5499&authkey=!AHzTjUZVtyXCsqs&ithint=file%2cdocx)
 
 [Draft 2](https://onedrive.live.com/redir?resid=1571C717A54B2868!5498&authkey=!AFB1F08dJGom2HI&ithint=file%2cdocx)
