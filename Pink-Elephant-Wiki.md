@@ -5,6 +5,8 @@
 
 ### Software Product Manual
 
+[Revision 1.2](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iif9puqw6sn3/SWE574Group2SPMRev1.2.docx)
+
 [Revision 1.1](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ii56qz6d6r11/SWE574Group2SPMRev1.1.docx)
 
 [Revision 1.0](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ihvv0jxg7kyy/SWE574Group2SPMRev1.0.docx)
