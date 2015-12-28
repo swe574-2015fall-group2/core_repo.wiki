@@ -122,6 +122,20 @@ Issues with test cases will be specified here so that our instructor can easily 
 
 [Create Group error messages should be fixed #6](https://github.com/swe574-2015fall-group2/webapp_repo/issues/6)
 
+[Update Discussion - Tags field is not saved #80](https://github.com/swe574-2015fall-group2/webapp_repo/issues/80)
+
+[Meeting Hours - Start and End values should be more detailed #19](https://github.com/swe574-2015fall-group2/webapp_repo/issues/19)
+
+[Create New Meeting - Static content in Discussions panel should be removed #69](https://github.com/swe574-2015fall-group2/webapp_repo/issues/69)
+
+[Web Project - Note Functions - View Note #39](https://github.com/swe574-2015fall-group2/webapp_repo/issues/39)
+
+[Group Details - Notes are not listed #84](https://github.com/swe574-2015fall-group2/webapp_repo/issues/84)
+
+[Group Details - Meeting name should be listed in the group details page instead of description #85](https://github.com/swe574-2015fall-group2/webapp_repo/issues/85)
+
+[Update Meeting - Page title should be revised #86](https://github.com/swe574-2015fall-group2/webapp_repo/issues/86)
+
 **Mobile Repo**
 
 [ContactPersonName, ContactPersonEmail and ContactPersonPhone attributes should be added to activity_view_meeting.xml Layout File #32](https://github.com/swe574-2015fall-group2/android_repo/issues/32)
