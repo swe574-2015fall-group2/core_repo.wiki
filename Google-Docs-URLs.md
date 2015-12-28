@@ -1,3 +1,5 @@
+This page is for group members to work on draft documents for the next version to be completed.
+
 SPM
 
 https://docs.google.com/document/d/1R4wp-3Bxks84AyPFHDlrBPTbM-eOLxQ8QqMnagd0q5Q/edit?usp=sharing
