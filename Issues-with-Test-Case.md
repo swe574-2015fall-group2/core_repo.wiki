@@ -12,7 +12,7 @@ Issues with test cases will be specified here so that our instructor can easily 
 
 [Update Note - Static Group Name](https://github.com/swe574-2015fall-group2/webapp_repo/issues/102)
 
-[Create New Note - Err: Meeting Not Found #99](Create New Note - Err: Meeting Not Found #99)
+[Create New Note - Err: Meeting Not Found #99](https://github.com/swe574-2015fall-group2/webapp_repo/issues/99)
 
 [Update Note - Existing note cannot be updated #98](https://github.com/swe574-2015fall-group2/webapp_repo/issues/98)
 
