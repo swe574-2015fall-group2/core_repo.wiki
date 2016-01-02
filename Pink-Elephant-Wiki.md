@@ -1,5 +1,5 @@
 ### Production Links
-[Pink Elephant WEB](http://162.243.215.160/#/)
+[Pink Elephant WEB](http://162.243.18.170/#/)
 
 [http://162.243.18.170:9000/api-docs](http://162.243.18.170:9000/api-docs) can be used with [Swagger](http://petstore.swagger.io/#/)
 
