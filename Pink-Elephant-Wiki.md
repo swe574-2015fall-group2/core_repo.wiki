@@ -3,7 +3,15 @@
 
 [http://162.243.18.170:9000/api-docs](http://162.243.18.170:9000/api-docs) can be used with [Swagger](http://petstore.swagger.io/#/)
 
+### Showcase Video
+
+[YouTube Link](https://www.youtube.com/watch?v=H4yuDaVVn_w)
+
+[Direct Download](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iizwm0q0ssz8/pink_elephant.mp4)
+
 ### Software Product Manual
+
+[Revision 1.3](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iizwia3ze9u1/SWE574Group2SPMRev1.3.docx)
 
 [Revision 1.2](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iif9puqw6sn3/SWE574Group2SPMRev1.2.docx)
 
@@ -33,6 +41,8 @@
 
 
 ### Project Plan
+
+[Revision 1.9](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iizwkm79ypv4/Project_Plan_Rev_1.9.pdf)
 
 [Revision 1.8](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iig5mbwvzzma/SWE574ProjectPlanRev1.8.pdf)
 
