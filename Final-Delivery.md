@@ -18,7 +18,7 @@ Smartphone with at least 1 GB RAM, Android 4.4.4 KitKat mobile operating system
 
 [Web - Final Version](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/igh3kvshpf6m/Pink_Elephant_Rev_1.3.bmpr)
 
-[Mobile - Final Version](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/igh3kvshpf6m/Pink_Elephant_Rev_1.3.bmpr)
+[Mobile - Final Version](https://onedrive.live.com/redir?resid=1571C717A54B2868!5502&authkey=!AKN_HvLU9jGSsss&ithint=file%2cpdf)
 
 [All Versions](https://github.com/swe574-2015fall-group2/core_repo/wiki/Pink-Elephant-Wiki)
 
@@ -37,6 +37,8 @@ Smartphone with at least 1 GB RAM, Android 4.4.4 KitKat mobile operating system
 #### Test documents
 
 [Issues with Test Cases Included](https://github.com/swe574-2015fall-group2/core_repo/wiki/Issues-with-Test-Case)
+
+Enter the following link in [Swagger](http://petstore.swagger.io/#/) to test Web Services: http://162.243.18.170:9000/api-docs
 
 #### User documentation.
 
