@@ -47,3 +47,15 @@ Enter the following link in [Swagger](http://petstore.swagger.io/#/) to test Web
 [SPM - All Versions](https://github.com/swe574-2015fall-group2/core_repo/wiki/Pink-Elephant-Wiki)
 
 [Showcase Video](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iizwm0q0ssz8/pink_elephant.mp4)
+
+#### Project Planning
+
+[Project Plan - Final Version](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iizwkm79ypv4/Project_Plan_Rev_1.9.pdf)
+
+[Project Plan - Trello](https://trello.com/b/IgUyJfgI/pink-elephant-project-plan)
+
+[Web Issues](https://github.com/swe574-2015fall-group2/webapp_repo/issues)
+
+[Android Issues](https://github.com/swe574-2015fall-group2/android_repo/issues)
+
+[Back End Issues](https://github.com/swe574-2015fall-group2/core_repo/issues)
