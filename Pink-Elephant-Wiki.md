@@ -11,7 +11,7 @@
 
 ### Software Product Manual
 
-[Revision 1.4](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ij203c38ds32/SWE574Group2SPMRev1.4.docx)
+[Revision 1.4](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ij20coq3s0f5/SWE574Group2SPMRev1.4.docx)
 
 [Revision 1.3](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iizwia3ze9u1/SWE574Group2SPMRev1.3.docx)
 
