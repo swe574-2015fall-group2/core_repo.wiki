@@ -42,7 +42,7 @@ Enter the following link in [Swagger](http://petstore.swagger.io/#/) to test Web
 
 #### User documentation.
 
-[SPM - Final Version](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/iizwia3ze9u1/SWE574Group2SPMRev1.3.docx)
+[SPM - Final Version](https://d1b10bmlvqabco.cloudfront.net/attach/if3ll4yun9p306/if3lox78amb74s/ij203c38ds32/SWE574Group2SPMRev1.4.docx)
 
 [SPM - All Versions](https://github.com/swe574-2015fall-group2/core_repo/wiki/Pink-Elephant-Wiki)
 
