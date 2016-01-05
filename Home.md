@@ -4,3 +4,5 @@ You can see our production link, api documentation via Swagger and all other doc
 
 Test cases in our issues can be examined in [Issues with Test Case](https://github.com/swe574-2015fall-group2/core_repo/wiki/Issues-with-Test-Case) page.
 
+Our final product delivery document can be examined in [Final Delivery](https://github.com/swe574-2015fall-group2/core_repo/wiki/Final-Delivery) page.
+
